@@ -1,0 +1,22 @@
+{
+  "network": "studionet",
+  "contract": "0x7C92612e907bf77B7297D79F2dB9eD7BA3FE1D3a",
+  "deploy_tx": "0xa8d660d2550b21d217f11302475ddaba4a4d81a14b023ba3929585242af2816f",
+  "author": "0xde6F4E2EAD92BE954D5619E1C65B38d5F4E4B1Cc",
+  "no_backer": "0xCD75c0a32db52C0D0af4Ccc32C4B81f6b1EBd993",
+  "claim_id": "py-lang-2026",
+  "question": "Is Python a high-level programming language?",
+  "evidence": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+  "outcome": {
+    "author": "0xde6F4E2EAD92BE954D5619E1C65B38d5F4E4B1Cc",
+    "domains": "en.wikipedia.org",
+    "evidence": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "no_backers": 1,
+    "outcome": "YES",
+    "pot": 2,
+    "question": "Is Python a high-level programming language?",
+    "resolved": true,
+    "yes_backers": 1
+  },
+  "owner_credit": "2"
+}
